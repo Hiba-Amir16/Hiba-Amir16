@@ -2,15 +2,15 @@
 
 ### ✨ Artificial Intelligence Student | Aspiring AI Developer
 
-Welcome to my GitHub profile!
+Welcome to my GitHub profile! 🌷
 
 I'm an Artificial Intelligence student passionate about exploring the fascinating world of technology, intelligent systems, and problem-solving.
 
-My primary interest lies in **Artificial Intelligence and Machine Learning**. I enjoy learning how intelligent systems work and experimenting with ideas through practical projects.
+My primary interest lies in **Artificial Intelligence and Machine Learning**. I enjoy understanding how intelligent systems work, exploring new concepts, and transforming ideas into practical projects.
 
-Alongside my AI journey, I have experience in **Frontend Development** and some Backend Development, which allows me to build interactive applications and understand how different parts of software work together.
+Alongside my AI journey, I have experience in **Frontend Development** and some **Backend Development**. I enjoy building interactive applications and exploring how different technologies come together to create meaningful solutions.
 
-I'm continuously learning, exploring new technologies, and turning my knowledge into practical projects. My GitHub is a reflection of my learning journey, experiments, and growth as a developer.
+I'm continuously learning, experimenting, and improving my technical skills through academic learning and hands-on projects. This GitHub profile represents my journey as a developer, my experiments, and my growing interest in Artificial Intelligence.
 
 ---
 
@@ -18,71 +18,81 @@ I'm continuously learning, exploring new technologies, and turning my knowledge 
 
 - 🎓 Artificial Intelligence Student.
 - 🤖 Passionate about Artificial Intelligence and Machine Learning.
-- 🧠 Interested in intelligent systems and AI-powered applications.
+- 🧠 Interested in intelligent systems, LLMs, and AI-powered applications.
 - 💻 Experience in Frontend Development with some Backend Development.
-- 🚀 Enjoy building projects and exploring new technologies.
-- 🌱 Currently expanding my knowledge through practical implementation.
-- ✨ Believe in learning by building and improving every day.
+- 🚀 Love building projects and exploring new technologies.
+- 🌱 Always learning, experimenting, and improving.
+- ✨ Believe in learning by building.
 
 ---
 
 ## 🧠 AI & Machine Learning Projects
 
-These projects represent my growing interest in Artificial Intelligence and intelligent systems.
+My primary focus is exploring Artificial Intelligence through practical projects and experimentation.
 
-### 1. AI-Powered Talent Scout — HR Automation
+### 🤖 AI-Powered Talent Scout — HR Automation
 
 An AI-focused project exploring automation in recruitment and talent scouting.
 
-🔗 [View Repository](https://github.com/Hiba-Amir16/AI-Powered-Talent-Scout--HR-Automation)
+🔗 [Explore Repository](https://github.com/Hiba-Amir16/AI-Powered-Talent-Scout--HR-Automation)
 
-### 2. Swarm Intelligence
+### 🐝 Swarm Intelligence
 
-A project exploring the field of swarm intelligence and intelligent systems.
+A project exploring swarm intelligence and intelligent systems.
 
-🔗 [View Repository](https://github.com/Hiba-Amir16/swarm_Intelligence)
+🔗 [Explore Repository](https://github.com/Hiba-Amir16/swarm_Intelligence)
 
 ---
 
 ## 💻 Web Development Projects
 
-My Web Development projects reflect my practical experience in designing and developing interactive applications.
+Alongside my interest in AI, I've worked on different web development projects that have helped me develop practical programming and application-building skills.
 
-| Project | Repository |
-|---|---|
-| Travelling Website | [View Project](https://github.com/Hiba-Amir16/Travelling_Website) |
-| Joke Generator Website | [View Project](https://github.com/Hiba-Amir16/Joke_Generator_website) |
-| Event Planner | [View Project](https://github.com/Hiba-Amir16/event-planner) |
-| E-Commerce Website | [View Project](https://github.com/Hiba-Amir16/e-commerce) |
-| Summer Camp Dashboard | [View Project](https://github.com/Hiba-Amir16/summer-camp-dashboard) |
+| Project                   | Repository                                                            |
+| ------------------------- | --------------------------------------------------------------------- |
+| ✈️ Travelling Website     | [View Project](https://github.com/Hiba-Amir16/Travelling_Website)     |
+| 😂 Joke Generator         | [View Project](https://github.com/Hiba-Amir16/Joke_Generator_website) |
+| 📅 Event Planner          | [View Project](https://github.com/Hiba-Amir16/event-planner)          |
+| 🛍️ E-Commerce Website    | [View Project](https://github.com/Hiba-Amir16/e-commerce)             |
+| 🏕️ Summer Camp Dashboard | [View Project](https://github.com/Hiba-Amir16/summer-camp-dashboard)  |
 
 ---
 
-## 🛠️ Technical Interests
+## 🛠️ Tech Stack & Skills
+
+### 🧠 AI & Machine Learning
 
 - Artificial Intelligence
 - Machine Learning
-- Python Programming
-- Frontend Development
-- Backend Development
-- Intelligent Applications
+- Large Language Models (LLMs)
 
----
+### 💻 Programming Languages
 
-## 📊 GitHub Statistics
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,java](https://skillicons.dev/icons?i=python,cpp,java)" /> \</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hiba-Amir16&show_icons=true&theme=tokyonight&title_color=c084fc&icon_color=c084fc)
+### 🌐 Web Development
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Amir16&layout=compact&theme=tokyonight&title_color=c084fc)
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+
+### 🗄️ Database
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
 
 ---
 
 ## 🌱 Currently Exploring
 
 - Deepening my understanding of Artificial Intelligence.
-- Exploring Machine Learning concepts.
+- Exploring Machine Learning concepts and applications.
+- Learning more about intelligent systems and LLMs.
 - Building more AI-focused projects.
 - Improving my programming and problem-solving skills.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Hiba-Amir16&show_icons=true&theme=tokyonight&title_color=c084fc&icon_color=c084fc&hide_border=true](https://github-readme-stats.vercel.app/api?username=Hiba-Amir16\&show_icons=true\&theme=tokyonight\&title_color=c084fc\&icon_color=c084fc\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Amir16&layout=compact&theme=tokyonight&title_color=c084fc&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Amir16\&layout=compact\&theme=tokyonight\&title_color=c084fc\&hide_border=true)" height="165"/> \</p>
 
 ---
 
