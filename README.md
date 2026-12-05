@@ -38,7 +38,7 @@ My primary focus is exploring Artificial Intelligence and Machine Learning throu
 
 An ML-based screening assistant built with Python and Streamlit. It compares multiple machine learning models and provides interactive risk predictions and performance visualizations.
 
-🔗 [Explore Repository](ADD_CARDIOCHECK_REPOSITORY_LINK)
+🔗 [Explore Repository](https://github.com/Hiba-Amir16/CardioCheck)
 
 ### 🤖 AI-Powered Talent Scout — HR Automation
 
