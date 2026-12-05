@@ -76,17 +76,21 @@ Alongside my interest in AI, I've worked on different web development projects t
 - Machine Learning
 - Large Language Models (LLMs)
 
+### 🧠 Artificial Intelligence & Machine Learning
+
+![Python](https://skillicons.dev/icons?i=python)
+
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,java](https://skillicons.dev/icons?i=python,cpp,java)" /> \</p>
+![Programming Languages](https://skillicons.dev/icons?i=python,cpp,java)
 
 ### 🌐 Web Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+![Web Development](https://skillicons.dev/icons?i=html,css,react)
 
 ### 🗄️ Database
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
+![MySQL](https://skillicons.dev/icons?i=mysql)
 
 ---
 
