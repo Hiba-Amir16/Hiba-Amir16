@@ -28,21 +28,27 @@ I'm continuously learning, experimenting, and improving my technical skills thro
 
 ## 🧠 AI & Machine Learning Projects
 
-My primary focus is exploring Artificial Intelligence through practical projects and experimentation.
+My primary focus is exploring Artificial Intelligence and Machine Learning through practical projects and experimentation.
+
+### 💜 CardioCheck — Heart Disease Risk Screening Assistant
+
+An ML-based screening assistant built with Python and Streamlit. It compares multiple machine learning models and provides interactive risk predictions and performance visualizations.
+
+🔗 [Explore Repository](ADD_CARDIOCHECK_REPOSITORY_LINK)
 
 ### 🤖 AI-Powered Talent Scout — HR Automation
 
-An AI-focused project exploring automation in recruitment and talent scouting.
+An AI-powered recruitment automation project that analyzes resumes, evaluates candidate profiles, and supports automated shortlisting.
 
 🔗 [Explore Repository](https://github.com/Hiba-Amir16/AI-Powered-Talent-Scout--HR-Automation)
 
-### 🐝 Swarm Intelligence
+### 🐝 Swarm Intelligence — Drone Path Planning
 
-A project exploring swarm intelligence and intelligent systems.
+A simulation exploring decentralized drone coordination, flocking behaviour, obstacle-aware navigation, and 2D/3D swarm movement.
 
 🔗 [Explore Repository](https://github.com/Hiba-Amir16/swarm_Intelligence)
 
----
+
 
 ## 💻 Web Development Projects
 
