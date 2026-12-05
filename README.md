@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./github-banner.png" width="100%" alt="Hiba Amir - AI Developer Banner"/>
 </p>
+
 # 💜 Hi, I'm Hiba Amir!
 
 ### ✨ Artificial Intelligence Student | Aspiring AI Developer
